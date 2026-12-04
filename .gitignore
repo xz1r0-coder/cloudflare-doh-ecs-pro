@@ -1,0 +1,12 @@
+node_modules/
+coverage/
+.wrangler/
+dist/
+*.log
+manual-upload/
+*.tsbuildinfo
+.env
+.env.*
+.npmrc
+.serena/
+logs/
